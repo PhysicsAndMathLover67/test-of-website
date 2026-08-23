@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math | Beautiful Problems</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 0 20px;
+      color: #222;
+      background: linear-gradient(to bottom, #eef4ff, #fafafa);
+    }
+
+    header {
+      text-align: center;
+      padding: 55px 20px 35px;
+    }
+
+    header h1 {
+      font-size: 2.7rem;
+      color: #243b53;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #627d98;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      margin-top: 25px;
+    }
+
+    nav a {
+      color: #356cb3;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .category {
+      margin-top: 45px;
+    }
+
+    .category-title {
+      color: #243b53;
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .category-description {
+      color: #627d98;
+      margin-bottom: 25px;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .topic {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      border-left: 4px solid #5b8fd1;
+    }
+
+    .topic h3 {
+      color: #356cb3;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .topic p {
+      color: #52606d;
+      margin-bottom: 15px;
+    }
+
+    .topic a {
+      color: #356cb3;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .topic a:hover {
+      text-decoration: underline;
+    }
+
+    .misc {
+      border-left-color: #8b6bb1;
+    }
+
+    .misc h3 {
+      color: #76539d;
+    }
+
+    footer {
+      text-align: center;
+      color: #829ab1;
+      padding: 50px 0 40px;
+    }
+
+    @media (max-width: 650px) {
+      .topics {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Mathematics</h1>
+    <p>
+      From olympiad problems to the deeper structures of modern mathematics.
+    </p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="math.html">Math</a>
+      <a href="physics.html">Physics</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- OLYMPIAD MATH -->
+
+    <section class="category">
+      <h2 class="category-title">Olympiad Mathematics</h2>
+
+      <p class="category-description">
+        Elegant problems from IMO, national olympiads, and other competitions.
+      </p>
+
+      <div class="topics">
+
+        <div class="topic">
+          <h3>Algebra</h3>
+          <p>
+            Inequalities, functional equations, polynomials, sequences,
+            equations, and algebraic tricks.
+          </p>
+          <a href="math/algebra.html">Explore Algebra →</a>
+        </div>
+
+        <div class="topic">
+          <h3>Combinatorics</h3>
+          <p>
+            Counting, graph theory, extremal problems, invariants,
+            probabilistic ideas, and clever constructions.
+          </p>
+          <a href="math/combinatorics.html">Explore Combinatorics →</a>
+        </div>
+
+        <div class="topic">
+          <h3>Number Theory</h3>
+          <p>
+            Divisibility, Diophantine equations, primes, modular arithmetic,
+            quadratic residues, p-adic valuation, and Vieta jumping.
+          </p>
+          <a href="math/number-theory.html">Explore Number Theory →</a>
+        </div>
+
+        <div class="topic">
+          <h3>Geometry</h3>
+          <p>
+            Euclidean geometry, circles, transformations, projective ideas,
+            coordinates, and beautiful synthetic arguments.
+          </p>
+          <a href="math/geometry.html">Explore Geometry →</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- HIGHER MATH -->
+
+    <section class="category">
+      <h2 class="category-title">Higher Mathematics</h2>
+
+      <p class="category-description">
+        Beyond olympiad mathematics: abstract structures, beautiful proofs,
+        and ideas from advanced mathematics.
+      </p>
+
+      <div class="topics">
+
+        <div class="topic">
+          <h3>Abstract &amp; Linear Algebra</h3>
+          <p>
+            Vector spaces, linear maps, matrices, eigenvalues, groups,
+            rings, fields, and abstract algebraic structures.
+          </p>
+          <a href="math/abstract-algebra.html">
+            Explore Abstract &amp; Linear Algebra →
+          </a>
+        </div>
+
+        <div class="topic">
+          <h3>Algebraic Number Theory</h3>
+          <p>
+            Number fields, algebraic integers, ideals, unique factorization,
+            and deeper questions about Diophantine equations.
+          </p>
+          <a href="math/algebraic-number-theory.html">
+            Explore Algebraic Number Theory →
+          </a>
+        </div>
+
+        <div class="topic">
+          <h3>Analysis &amp; Topology</h3>
+          <p>
+            Limits, continuity, convergence, metric spaces, compactness,
+            connectedness, and the rigorous study of infinity.
+          </p>
+          <a href="math/analysis-topology.html">
+            Explore Analysis &amp; Topology →
+          </a>
+        </div>
+
+        <div class="topic misc">
+          <h3>Miscellaneous</h3>
+          <p>
+            Interesting mathematics that does not quite fit anywhere else:
+            puzzles, beautiful proofs, historical problems, and oddities.
+          </p>
+          <a href="math/miscellaneous.html">
+            Explore Miscellaneous →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Beautiful Problems in Math and Physics
+    </p>
+  </footer>
+
+</body>
+</html>

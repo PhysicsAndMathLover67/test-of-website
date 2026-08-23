@@ -1,16 +1,139 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>it works</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math & Physics | Beautiful Problems</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 0 20px;
+      color: #222;
+      background: linear-gradient(to bottom, #eef4ff, #fafafa);
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 50px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #243b53;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #627d98;
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      max-width: 700px;
+      margin: 30px auto 0;
+    }
+
+    .link-card {
+      background: white;
+      padding: 35px 25px;
+      border-radius: 10px;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      border-left: 4px solid #5b8fd1;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 7px 20px rgba(0, 0, 0, 0.09);
+    }
+
+    .link-card h2 {
+      color: #356cb3;
+      margin: 0 0 8px;
+    }
+
+    .link-card p {
+      color: #52606d;
+      margin: 0;
+    }
+
+    .physics {
+      border-left-color: #4f9f91;
+    }
+
+    .physics h2 {
+      color: #347f73;
+    }
+
+    footer {
+      text-align: center;
+      color: #829ab1;
+      padding: 70px 0 40px;
+    }
+
+    @media (max-width: 650px) {
+      .links {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.3rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <h1>yay!</h1>
 
-    <p>I made this website with GitHub Pages.</p>
+  <header>
+    <h1>Math &amp; Physics</h1>
 
-    <button onclick="alert('Hello!')">
-        Click Me
-    </button>
+    <p>
+      Beautiful problems, elegant proofs, and the ideas behind
+      mathematics and physics.
+    </p>
+  </header>
+
+  <main>
+    <div class="links">
+
+      <a class="link-card" href="math.html">
+        <h2>Mathematics</h2>
+        <p>
+          Olympiad problems, proofs, algebra, geometry,
+          number theory, analysis, and more.
+        </p>
+      </a>
+
+      <a class="link-card physics" href="physics.html">
+        <h2>Physics</h2>
+        <p>
+          Mechanics, electromagnetism, relativity,
+          quantum mechanics, and more.
+        </p>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Beautiful Problems in Math and Physics</p>
+  </footer>
+
 </body>
 </html>

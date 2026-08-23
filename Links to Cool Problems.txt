@@ -1,0 +1,2 @@
+cool inradius trick: https://artofproblemsolving.com/wiki/index.php?title=2004_AIME_I_Problems/Problem_10
+avoid the assumption trap: https://artofproblemsolving.com/wiki/index.php?title=2004_AIME_I_Problems/Problem_4
