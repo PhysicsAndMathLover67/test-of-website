@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physics | Beautiful Problems</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 0 20px;
+      color: #222;
+      background: linear-gradient(to bottom, #eef4ff, #fafafa);
+    }
+
+    header {
+      text-align: center;
+      padding: 55px 20px 35px;
+    }
+
+    header h1 {
+      font-size: 2.7rem;
+      color: #243b53;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #627d98;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      margin-top: 25px;
+    }
+
+    nav a {
+      color: #356cb3;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .topic {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      border-left: 4px solid #5b8fd1;
+    }
+
+    .topic h3 {
+      color: #356cb3;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .topic p {
+      color: #52606d;
+      margin-bottom: 15px;
+    }
+
+    .topic a {
+      color: #356cb3;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .topic a:hover {
+      text-decoration: underline;
+    }
+
+    .misc {
+      border-left-color: #8b6bb1;
+    }
+
+    .misc h3 {
+      color: #76539d;
+    }
+
+    footer {
+      text-align: center;
+      color: #829ab1;
+      padding: 50px 0 40px;
+    }
+
+    @media (max-width: 650px) {
+      .topics {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Physics</h1>
+
+    <p>
+      Cool problems from physics olympiads, and interesting ideas from modern physics.
+    </p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="math.html">Math</a>
+      <a href="physics.html">Physics</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="topics">
+
+      <div class="topic">
+        <h3>Classical Mechanics</h3>
+        <p>
+          The mathematical theory of motion and dynamical systems, including
+          Lagrangians, Hamiltonians, action principles, symmetries,
+          conservation laws, phase space, and stability.
+        </p>
+        <a href="physics/classical-mechanics.html">
+          Explore Classical Mechanics →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Fluid Mechanics</h3>
+        <p>
+          The mechanics of continuous media, including fluid flow, Euler and
+          Navier–Stokes equations, waves, turbulence, instabilities, and
+          conservation laws.
+        </p>
+        <a href="physics/fluid-mechanics.html">
+          Explore Fluid Mechanics →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Electricity &amp; Magnetism</h3>
+        <p>
+          Electric and magnetic fields, Maxwell's equations, potentials,
+          gauge symmetry, electromagnetic waves, radiation, and the
+          interaction of fields with matter.
+        </p>
+        <a href="physics/electromagnetism.html">
+          Explore Electricity &amp; Magnetism →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Quantum Mechanics &amp; Field Theory</h3>
+        <p>
+          Quantum states, operators, symmetries, angular momentum,
+          perturbation theory, scattering, path integrals, quantum fields,
+          gauge theories, and renormalization.
+        </p>
+        <a href="physics/quantum-field-theory.html">
+          Explore Quantum Mechanics &amp; Field Theory →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Statistical Physics</h3>
+        <p>
+          The connection between microscopic and macroscopic physics through
+          ensembles, partition functions, entropy, fluctuations, correlations,
+          thermodynamics, and phase transitions.
+        </p>
+        <a href="physics/statistical-physics.html">
+          Explore Statistical Physics →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Relativity</h3>
+        <p>
+          Special and general relativity, spacetime geometry, Lorentz
+          transformations, four-vectors, differential geometry, Einstein's
+          equations, black holes, and gravitational waves.
+        </p>
+        <a href="physics/relativity.html">
+          Explore Relativity →
+        </a>
+      </div>
+
+      <div class="topic">
+        <h3>Nuclear &amp; Particle Physics</h3>
+        <p>
+          Nuclear structure, scattering, decay, fundamental particles,
+          gauge symmetries, the Standard Model, fundamental interactions,
+          and physics beyond the Standard Model.
+        </p>
+        <a href="physics/nuclear-particle.html">
+          Explore Nuclear &amp; Particle Physics →
+        </a>
+      </div>
+
+      <div class="topic misc">
+        <h3>Miscellaneous</h3>
+        <p>
+          Beautiful problems, thought experiments, paradoxes, elegant
+          derivations, unusual physical systems, and connections between
+          different areas of physics.
+        </p>
+        <a href="physics/miscellaneous.html">
+          Explore Miscellaneous →
+        </a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Beautiful Problems in Math and Physics
+    </p>
+  </footer>
+
+</body>
+</html>
