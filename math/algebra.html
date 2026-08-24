@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Algebra | Math & Physics</title>
+
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #f5f7fb;
+        color: #1e293b;
+        line-height: 1.7;
+    }
+
+    header {
+        text-align: center;
+        padding: 50px 20px;
+        background: #ffffff;
+        border-bottom: 1px solid #d9e2ec;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 3rem;
+        color: #1e3a5f;
+    }
+
+    header p {
+        margin-top: 10px;
+        color: #64748b;
+        font-size: 1.1rem;
+    }
+
+    nav {
+        text-align: center;
+        padding: 16px;
+        background: #1e3a5f;
+        border-bottom: 1px solid #16324f;
+    }
+
+    nav a {
+        color: #ffffff;
+        text-decoration: none;
+        margin: 0 15px;
+        transition: color 0.2s;
+    }
+
+    nav a:hover {
+        color: #b9d9f7;
+    }
+
+    main {
+        max-width: 950px;
+        margin: 45px auto;
+        padding: 0 20px;
+    }
+
+    .problem {
+        background: #ffffff;
+        border: 1px solid #d9e2ec;
+        border-radius: 12px;
+        padding: 30px;
+        margin-bottom: 40px;
+        box-shadow: 0 4px 14px rgba(30, 58, 95, 0.08);
+    }
+
+    .problem-title {
+        margin-top: 0;
+        color: #1e5a91;
+        font-size: 1.8rem;
+    }
+
+    .problem-label {
+        color: #718096;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .problem-statement {
+        font-size: 1.08rem;
+        margin-top: 20px;
+    }
+
+    .solution-button {
+        margin-top: 25px;
+        padding: 11px 20px;
+        background: #2f6fa3;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-family: inherit;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.2s, transform 0.1s;
+    }
+
+    .solution-button:hover {
+        background: #245b87;
+    }
+
+    .solution-button:active {
+        transform: scale(0.98);
+    }
+
+    .solution {
+        display: none;
+        margin-top: 25px;
+        padding: 25px;
+        background: #f1f6fb;
+        border-left: 4px solid #2f6fa3;
+        border-radius: 7px;
+    }
+
+    .solution.show {
+        display: block;
+    }
+
+    .solution h3 {
+        margin-top: 0;
+        color: #1e5a91;
+    }
+
+    .claim {
+        margin: 25px 0;
+        padding: 18px;
+        background: #f8fafc;
+        border: 1px solid #d9e2ec;
+        border-radius: 8px;
+    }
+
+    .claim-title {
+        color: #1e5a91;
+        font-weight: bold;
+    }
+
+    .answer {
+        margin-top: 25px;
+        padding: 20px;
+        text-align: center;
+        background: #e8f2fb;
+        border: 1px solid #9fc4e3;
+        border-radius: 8px;
+        font-size: 1.3rem;
+        color: #1e3a5f;
+    }
+
+    footer {
+        text-align: center;
+        padding: 35px 20px;
+        margin-top: 60px;
+        color: #64748b;
+        background: #ffffff;
+        border-top: 1px solid #d9e2ec;
+    }
+
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 2.3rem;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px 8px;
+        }
+
+        .problem {
+            padding: 22px;
+        }
+    }
+</style>
+    <!-- MathJax -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+
+    <script async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Algebra</h1>
+    <p>Problems, ideas, and solutions</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="../math.html">Math</a>
+    <a href="../physics.html">Physics</a>
+</nav>
+
+<main>
+
+    <div class="problem">
+
+        <div class="problem-label">
+            International Mathematical Olympiad · 2025
+        </div>
+
+        <h2 class="problem-title">
+            Problem 3 — Bonza Functions
+        </h2>
+
+        <div class="problem-statement">
+
+            <p>
+                Let \(\mathbb{N}\) denote the set of positive integers.
+                A function
+                \[
+                f:\mathbb{N}\to\mathbb{N}
+                \]
+                is said to be <em>bonza</em> if
+                \[
+                f(a)\mid b^a-f(b)^{f(a)}
+                \]
+                for all positive integers \(a,b\).
+            </p>
+
+            <p>
+                Determine the smallest real constant \(c\) such that
+                \[
+                f(n)\leq cn
+                \]
+                for all bonza functions \(f\) and all positive integers \(n\).
+            </p>
+
+        </div>
+
+        <button class="solution-button" onclick="toggleSolution(this)">
+            Show Solution
+        </button>
+
+        <div class="solution">
+
+            <h3>Solution</h3>
+
+            <p>
+                We will prove that the optimal constant is
+                \[
+                \boxed{c=4}.
+                \]
+            </p>
+
+            <p>
+                Let \(P(a,b)\) denote the condition
+                \[
+                f(a)\mid b^a-f(b)^{f(a)}.
+                \]
+            </p>
+
+
+            <div class="claim">
+
+                <div class="claim-title">
+                    Claim 1: \(f(n)\mid n^n\) for every \(n\).
+                </div>
+
+                <p>
+                    Take \(a=b=n\). Then
+                    \[
+                    f(n)\mid n^n-f(n)^{f(n)}.
+                    \]
+                </p>
+
+                <p>
+                    Since \(f(n)\mid f(n)^{f(n)}\), it follows immediately that
+                    \[
+                    \boxed{f(n)\mid n^n}.
+                    \]
+                </p>
+
+            </div>
+
+
+            <div class="claim">
+
+                <div class="claim-title">
+                    Claim 2: Unless \(f(n)=n\) for every \(n\), we have
+                    \(f(p)=1\) for every odd prime \(p\).
+                </div>
+
+                <p>
+                    Let \(q\) be a prime for which \(f(q)>1\).
+                    By Claim 1,
+                    \[
+                    f(q)\mid q^q.
+                    \]
+                    Therefore \(f(q)\) is a power of \(q\).
+                </p>
+
+                <p>
+                    In particular,
+                    \[
+                    q\mid f(q).
+                    \]
+                </p>
+
+                <p>
+                    Now apply \(P(q,n)\):
+                    \[
+                    f(q)\mid n^q-f(n)^{f(q)}.
+                    \]
+                    Hence
+                    \[
+                    q\mid n^q-f(n)^{f(q)}.
+                    \]
+                </p>
+
+                <p>
+                    By Fermat's little theorem,
+                    \[
+                    n^q\equiv n\pmod q.
+                    \]
+                    Since \(f(q)\) is a power of \(q\),
+                    \[
+                    f(n)^{f(q)}\equiv f(n)\pmod q.
+                    \]
+                    Thus
+                    \[
+                    q\mid n-f(n).
+                    \]
+                </p>
+
+                <p>
+                    Therefore, if \(f(q)>1\), then \(q\) divides
+                    \(n-f(n)\) for every \(n\).
+                    Unless \(f\) is the identity function, this can happen
+                    for only finitely many primes \(q\).
+                </p>
+
+                <p>
+                    Now let \(p\) be any odd prime. Choose a sufficiently large
+                    prime \(q\) such that
+                    \[
+                    q\not\equiv1\pmod p
+                    \]
+                    and \(f(q)=1\).
+                </p>
+
+                <p>
+                    Applying \(P(p,q)\),
+                    \[
+                    f(p)\mid q^p-1.
+                    \]
+                    But
+                    \[
+                    q^p\equiv q\pmod p,
+                    \]
+                    so
+                    \[
+                    q^p-1\not\equiv0\pmod p.
+                    \]
+                    Since every prime divisor of \(f(p)\) must be \(p\),
+                    we conclude
+                    \[
+                    \boxed{f(p)=1}.
+                    \]
+                </p>
+
+            </div>
+
+
+            <div class="claim">
+
+                <div class="claim-title">
+                    Claim 3: \(f(n)\) is a power of \(2\).
+                </div>
+
+                <p>
+                    Suppose an odd prime \(p\) divides \(f(n)\).
+                    Apply \(P(n,p)\):
+                    \[
+                    f(n)\mid p^n-f(p)^{f(n)}.
+                    \]
+                </p>
+
+                <p>
+                    Since \(p\) is an odd prime and \(f(p)=1\),
+                    \[
+                    f(n)\mid p^n-1.
+                    \]
+                </p>
+
+                <p>
+                    But \(p\mid f(n)\), while
+                    \[
+                    p^n-1\equiv-1\pmod p,
+                    \]
+                    which is impossible.
+                </p>
+
+                <p>
+                    Hence no odd prime divides \(f(n)\). Therefore
+                    \[
+                    \boxed{f(n)=2^k}
+                    \]
+                    for some \(k\geq0\).
+                </p>
+
+            </div>
+
+
+            <div class="claim">
+
+                <div class="claim-title">
+                    Claim 4: \(f(n)\leq 2^{\nu_2(n)+2}\).
+                </div>
+
+                <p>
+                    Apply \(P(n,5)\). Since \(f(5)=1\),
+                    \[
+                    f(n)\mid5^n-1.
+                    \]
+                </p>
+
+                <p>
+                    We already know that \(f(n)\) is a power of \(2\).
+                    Therefore
+                    \[
+                    f(n)\leq2^{\nu_2(5^n-1)}.
+                    \]
+                </p>
+
+                <p>
+                    The standard \(2\)-adic valuation identity
+                    \[
+                    \nu_2(5^n-1)=\nu_2(n)+2
+                    \]
+                    gives
+                    \[
+                    f(n)\leq2^{\nu_2(n)+2}.
+                    \]
+                </p>
+
+                <p>
+                    Since
+                    \[
+                    2^{\nu_2(n)}\leq n,
+                    \]
+                    we obtain
+                    \[
+                    f(n)\leq4n.
+                    \]
+                </p>
+
+            </div>
+
+
+            <div class="claim">
+
+                <div class="claim-title">
+                    Claim 5: The constant \(4\) is actually attainable.
+                </div>
+
+                <p>
+                    Consider the function
+                    \[
+                    f(n)=
+                    \begin{cases}
+                        1,&n\text{ odd},\\
+                        16,&n=4,\\
+                        2,&n\text{ even},\ n\neq4.
+                    \end{cases}
+                    \]
+                </p>
+
+                <p>
+                    This function satisfies the bonza condition, and
+                    \[
+                    f(4)=16=4\cdot4.
+                    \]
+                </p>
+
+                <p>
+                    Therefore no constant smaller than \(4\) can work.
+                </p>
+
+            </div>
+
+
+            <div class="answer">
+                Therefore the smallest possible constant is
+                \[
+                \boxed{c=4}.
+                \]
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    Math & Physics · Beautiful Problems
+</footer>
+
+
+<script>
+function toggleSolution(button) {
+
+    const solution = button.nextElementSibling;
+
+    solution.classList.toggle("show");
+
+    if (solution.classList.contains("show")) {
+        button.textContent = "Hide Solution";
+    } else {
+        button.textContent = "Show Solution";
+    }
+
+    if (window.MathJax) {
+        MathJax.typesetPromise();
+    }
+}
+</script>
+
+</body>
+</html>
